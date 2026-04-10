@@ -70,7 +70,7 @@
 
 <h1>Dashboard</h1>
 
-<Counter initial={10} />
+<!--<Counter initial={10} />-->
 
 <div class="my-6 space-y-4">
 	<input
@@ -95,7 +95,8 @@
 {:else}
 	<div class="space-y-4">
 <!--		The id is used by Svelte as a stable identity to track each item across updates. -->
-		{#each filteredTasks as task (task.id)} // Loop through filteredTasks and for each item, call it task
+<!--		// Loop through filteredTasks and for each item, call it task-->
+		{#each filteredTasks as task (task.id)}
 			<TaskCard {task} />
 		{/each}
 	</div>
