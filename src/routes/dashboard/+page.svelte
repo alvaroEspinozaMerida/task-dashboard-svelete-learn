@@ -1,18 +1,20 @@
 <script lang="ts">
 	import TaskCard from '$lib/components/TaskCard.svelte';
 	import Counter from '$lib/components/Counter.svelte';
+	import type { Task, Priority } from '$lib/types/task';
+	//Deprecated moved to lib/tasks.ts
+	// type Priority = 'low' | 'medium' | 'high';
+	//
+	// type Task = {
+	// 	id: number;
+	// 	title: string;
+	// 	description: string;
+	// 	completed: boolean;
+	// 	priority: Priority;
+	// };
 
-	type Priority = 'low' | 'medium' | 'high';
-
-	type Task = {
-		id: number;
-		title: string;
-		description: string;
-		completed: boolean;
-		priority: Priority;
-	};
-
-	let tasks = [
+	//  type tasks explicitly
+	let tasks: Task[] = [
 		{
 			id: 1,
 			title: 'Learn Svelte',
